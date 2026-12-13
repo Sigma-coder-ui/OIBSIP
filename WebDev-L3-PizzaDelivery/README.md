@@ -116,7 +116,7 @@ The API runs at `http://localhost:5000`.
 
 ## 👤 Author
 **Abhishek Sharma**
-GitHub: [@your-username](https://github.com/your-username)
-LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+GitHub: [@your-username](https://github.com/SigmaCoder-Ui)
+LinkedIn: [your-profile](www.linkedin.com/in/abhishek-sharma-a9319228a)
 
 #oasisinfobyte #webdevelopment #internship
